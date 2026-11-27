@@ -37,7 +37,7 @@
 <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/graphql.png" alt="GraphQL" height="40" /> 
 <img style="margin: 5px" src="https://i.imgur.com/M19eEI4.png" alt="MaterialUI" height="40" />
 <img style="margin: 5px" src="https://i.imgur.com/Zeo5E2f.png" alt="Tailwind" height="40" />
-<img style="margin: 5px" src="https://cdn.jumpshare.com/preview/WTiFYfalo4hPS6UFRaSKQmTEaTlSzy3iDLRDItuBICuu9hDvfddOG8e1yjrcFxJU2MJHKnuj5b_ggCKj0gpAiH1qLoiWmjm6chMLxEHqXf8-jtLDez1CmKkPH alt="SolidJS" height="40" />
+<img style="margin: 5px" src="https://cdn.jumpshare.com/preview/WTiFYfalo4hPS6UFRaSKQmTEaTlSzy3iDLRDItuBICuu9hDvfddOG8e1yjrcFxJU2MJHKnuj5b_ggCKj0gpAiH1qLoiWmjm6chMLxEHqXf8-jtLDez1CmKkPH" alt="SolidJS" height="40" />
 <img style="margin: 5px" src="https://profilinator.rishav.dev/skills-assets/redux-original.svg" alt="Redux" height="40" />
 <img style="margin: 10px" src="https://i.imgur.com/MNPMUSu.png" alt="Blazor" height="40" />
 <details>
