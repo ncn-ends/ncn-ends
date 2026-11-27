@@ -33,7 +33,7 @@
 <img style="margin: 5px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="40" />  
 <img style="margin: 5px" src="https://i.imgur.com/E8GZ96Z.png" alt="React Native" height="40" />  
 <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/dotnetcore.png" alt=".NET Core" height="40" />  
-<img style="margin: 10px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/2560px-Node.js_logo.svg.png" alt="Node.js" height="40" />  
+<img style="margin: 10px" src="https://i.imgur.com/MXFv1tz.png" alt="Node.js" height="40" />  
 <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/graphql.png" alt="GraphQL" height="40" /> 
 <img style="margin: 5px" src="https://i.imgur.com/M19eEI4.png" alt="MaterialUI" height="40" />
 <img style="margin: 5px" src="https://i.imgur.com/Zeo5E2f.png" alt="Tailwind" height="40" />
